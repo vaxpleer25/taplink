@@ -4,6 +4,7 @@
 body {
   background-color: #f7f7f7;
   padding: 15px;
+  font-family: "Comic Sans MS", sans-serif;
 }
 .container {
   max-width: 393px;
@@ -15,8 +16,22 @@ body {
 .header {
   color: #fff;
   padding: 37px 53px 138px;
+
+  font-weight: lighter;
   background:
-    rgba(0, 0, 0, 0.39),
+    linear-gradient(0deg, #00000003, #00000003),
     url("../img/bg.png") no-repeat center / cover;
   border-radius: 30px 30px 80px 80px;
+}
+
+.hello {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 28px;
+  margin-bottom: 3px;
+}
+.hello-text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
 }
