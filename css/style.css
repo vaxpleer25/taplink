@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #f7f7f7;
+  padding: 15px;
+}
+.container {
+  max-width: 393px;
+  margin: auto;
+  border-radius: 30px;
+  box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.07);
+  background: #fafafa;
+}
+.header {
+  padding: 37px 53px 138px;
+}
