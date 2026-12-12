@@ -43,10 +43,11 @@ body {
   background-color: #fff;
   box-shadow: 0 0 30px 0 rgba(0, 0, 0, 0.07);
   border-radius: 15px;
+  padding: 10px;
+  margin-bottom: 20px;
 }
 .user-container {
   margin-top: -39px;
-  margin-bottom: 20px;
 }
 
 .avatar {
@@ -68,4 +69,41 @@ body {
   margin: 0;
   margin-bottom: 8px;
   color: #636363;
+}
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  max-width: 260px;
+  margin: auto;
+  margin-top: 10px;
+  gap: 10px;
+}
+.button {
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  flex-shrink: 1;
+  width: 100%;
+  border-radius: 17px;
+}
+.button-icon {
+  height: 20px;
+  object-fit: contain;
+}
+.vk {
+  background-color: #0077ff;
+}
+.tg {
+  background: linear-gradient(180deg, #2aabee, #229ed9);
+}
+.figma {
+  background: linear-gradient(180deg, #f24f1e66, #0acf8366);
+}
+.github {
+  background-color: #000;
+}
+.yt {
+  background-color: #f00;
 }
